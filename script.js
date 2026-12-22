@@ -303,3 +303,11 @@ window.startJarvis = startJarvis;
 
 // INICIALIZAÇÃO
 speak("Às suas ordens, senhor Davi. J.A.R.V.I.S. está online.");
+// ATIVAR SERVICE WORKER
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("J.A.R.V.I.S. offline preparado."))
+      .catch(error => console.error("Erro:", error));
+  });
+}
