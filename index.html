@@ -1,0 +1,57 @@
+<div class="jarvis">
+<script src="https://js.puter.com/v2/"></script>
+  <header>
+    <div class="logo">J.A.R.V.I.S.</div>
+    <div class="status">● SYSTEM ONLINE</div>
+  </header>
+
+  <main>
+    <div class="clock" id="clock">00:00:00</div>
+
+    <div class="reactor">
+      <div class="ring ring1"></div>
+      <div class="ring ring2"></div>
+      <div class="ring ring3"></div>
+      <div class="core">J</div>
+    </div>
+
+    <h1>J.A.R.V.I.S.</h1>
+    <p class="subtitle">
+      JUST A RATHER VERY INTELLIGENT SYSTEM
+    </p>
+
+    <p id="greeting">Boa noite, senhor Davi.</p>
+
+    <div class="response" id="response">
+      Sistemas operacionais.
+      Aguardo as suas instruções, senhor.
+    </div>
+
+    <button id="activate" onclick="startJarvis()">
+      ACTIVAR J.A.R.V.I.S.
+    </button>
+
+    <div id="voiceStatus">SISTEMA EM ESPERA</div>
+    <div class="system-panel">
+  <div>CORE <span>ONLINE</span></div>
+  <div>VOICE <span>READY</span></div>
+  <div>AI <span>ACTIVE</span></div>
+  <div>USER <span>DAVl</span></div>
+</div>
+
+    <div class="command">
+      <input id="command" placeholder="Dê uma ordem ao Jarvis...">
+      <button onclick="sendCommand()">➤</button>
+    </div>
+  </main>
+
+  <footer>
+    J.A.R.V.I.S. • PERSONAL AI SYSTEM
+  </footer>
+
+</div><section class="history">
+  <h3>HISTÓRICO DE COMANDOS</h3>
+  <div id="history">
+    <p>Sistema iniciado, senhor Davi.</p>
+  </div>
+</section>
